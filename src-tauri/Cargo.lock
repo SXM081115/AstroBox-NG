@@ -15,6 +15,7 @@ dependencies = [
  "astrobox-logic-security-wasmtime",
  "base64 0.23.1",
  "block2 0.6.2",
+ "bluest",
  "bluetooth",
  "btclassic-spp",
  "bytes",
